@@ -22,7 +22,7 @@ class MyApp extends StatelessWidget {
         ChangeNotifierProvider(create: (_) => LibraryProvider()),
       ],
       child: MaterialApp(
-        title: 'Pustakalaya - Library Management',
+        title: 'OpenShelf',
         theme: AppTheme.getTheme(),
         home: SplashScreen(),
         debugShowCheckedModeBanner: false,
@@ -99,34 +99,18 @@ class _SplashScreenState extends State<SplashScreen> {
                 child: ClipRRect(
                   borderRadius: BorderRadius.circular(10),
                   child: Image.asset(
-                    'assets/logo.png',
+                    'assets/logoshelf.png',
                     fit: BoxFit.contain,
                   ),
                 ),
               ),
               SizedBox(height: 30),
               Text(
-                'स्मृति पुस्तकालय',
+                'OpenShelf',
                 style: TextStyle(
                   fontSize: 32,
                   fontWeight: FontWeight.bold,
                   color: Colors.white,
-                ),
-              ),
-              Text(
-                'Smriti Library',
-                style: TextStyle(
-                  fontSize: 18,
-                  color: Colors.white70,
-                ),
-              ),
-              SizedBox(height: 20),
-              Text(
-                'Government of Chhattisgarh',
-                style: TextStyle(
-                  fontSize: 16,
-                  color: Colors.white60,
-                  fontStyle: FontStyle.italic,
                 ),
               ),
               SizedBox(height: 50),

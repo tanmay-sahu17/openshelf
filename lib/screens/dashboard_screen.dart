@@ -129,7 +129,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
             child: ClipRRect(
               borderRadius: BorderRadius.circular(4),
               child: Image.asset(
-                'assets/logo.png',
+                'assets/logoshelfpng',
                 fit: BoxFit.contain,
               ),
             ),
@@ -140,7 +140,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'स्मृति पुस्तकालय',
+                  'OpenShelf',
                   style: TextStyle(
                     color: Colors.white,
                     fontSize: 24,
@@ -167,7 +167,6 @@ class _DashboardScreenState extends State<DashboardScreen> {
             itemBuilder: (context) => [
               PopupMenuItem(
                 value: 'logout',
-                child: Row(
                   children: [
                     Icon(Icons.logout, color: Colors.red),
                     SizedBox(width: 8),

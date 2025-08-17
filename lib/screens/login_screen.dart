@@ -94,7 +94,7 @@ class _LoginScreenState extends State<LoginScreen> {
                         child: ClipRRect(
                           borderRadius: BorderRadius.circular(6),
                           child: Image.asset(
-                            'assets/logo.png',
+                            'assets/logoshelf.png',
                             fit: BoxFit.contain,
                           ),
                         ),
@@ -102,22 +102,10 @@ class _LoginScreenState extends State<LoginScreen> {
                       
                       SizedBox(height: 12),
                       
-                      // Government Title
-                      // Text(
-                      //   'छत्तीसगढ़ शासन',
-                      //   style: TextStyle(
-                      //     fontSize: isTablet ? 16 : 14,
-                      //     fontWeight: FontWeight.w600,
-                      //     color: Color(0xFF1E40AF),
-                      //     letterSpacing: 0.3,
-                      //   ),
-                      // ),
-                      
-                      // SizedBox(height: 6),
-                      
+
                       // Main Title
                       Text(
-                        'स्मृति पुस्तकालय',
+                        'OpenShelf',
                         style: TextStyle(
                           fontSize: isTablet ? 24 : 22,
                           fontWeight: FontWeight.w700,
@@ -160,18 +148,7 @@ class _LoginScreenState extends State<LoginScreen> {
                         Row(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
-                            // Container(
-                            //   padding: EdgeInsets.all(10),
-                            //   decoration: BoxDecoration(
-                            //     color: Color(0xFF1E40AF),
-                            //     borderRadius: BorderRadius.circular(10),
-                            //   ),
-                            //   child: Icon(
-                            //     Icons.login,
-                            //     color: Colors.white,
-                            //     size: 22,
-                            //   ),
-                            // ),
+                          
                             SizedBox(width: 12),
                             Text(
                               'लॉग इन',
@@ -448,24 +425,17 @@ class _LoginScreenState extends State<LoginScreen> {
                   ),
                   child: Column(
                     children: [
-                      Text(
-                        '2025 छत्तीसगढ़ शासन',
-                        style: TextStyle(
-                          color: Color(0xFF1E40AF),
-                          fontSize: isTablet ? 12 : 11,
-                          fontWeight: FontWeight.w600,
-                        ),
-                      ),
-                      SizedBox(height: 2),
-                      Text(
-                        'पुस्तकालय विभाग • SSIPMT, Raipur\nversion 2.0.0',
-                        style: TextStyle(
-                          color: Color(0xFF64748B),
-                          fontSize: isTablet ? 10 : 9,
-                          fontWeight: FontWeight.w500,
-                        ),
-                        textAlign: TextAlign.center,
-                      ),
+                      // You can add footer text here if needed
+                      // Example:
+                      // Text(
+                      //   '© 2025 OpenShelf',
+                      //   style: TextStyle(
+                      //     color: Color(0xFF1E40AF),
+                      //     fontSize: isTablet ? 12 : 11,
+                      //     fontWeight: FontWeight.w600,
+                      //   ),
+                      // ),
+                      SizedBox(height: 2)
                     ],
                   ),
                 ),
